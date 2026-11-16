@@ -1,0 +1,272 @@
+.page {
+  --ifm-tabs-color-active: var(--ifm-font-color-base);
+  --ifm-tabs-color-active-border: var(--perso);
+}
+
+/* ---------- En-tête ---------- */
+.header {
+  position: relative;
+  height: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0c0a0d;
+  display: flex;
+  align-items: flex-end;
+}
+
+.headerImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.headerPose .headerImg {
+  object-fit: contain;
+  object-position: right bottom;
+  background: radial-gradient(circle at 75% 60%,
+    color-mix(in srgb, var(--perso) 55%, transparent), transparent 60%);
+}
+
+.headerOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(12, 10, 13, 0.95) 0%, rgba(12, 10, 13, 0.4) 45%, transparent 75%);
+}
+
+.headerText {
+  position: relative;
+  padding: 1.5rem 2rem;
+  color: #fff;
+}
+
+.nom {
+  font-family: 'Germania One', var(--ifm-heading-font-family);
+  font-size: 3.5rem;
+  line-height: 1;
+  margin: 0 0 0.75rem;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badge {
+  border: 1px solid var(--perso);
+  background: color-mix(in srgb, var(--perso) 35%, transparent);
+  border-radius: 999px;
+  padding: 0.15rem 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badgeAlt {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.slogan {
+  margin: 0.75rem 0 0;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.tabs {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Aperçu ---------- */
+.apercu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.pose {
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 25px color-mix(in srgb, var(--perso) 45%, transparent));
+}
+
+.modeles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.modele {
+  margin: 0;
+  padding: 0.75rem;
+  text-align: center;
+  background: var(--ifm-background-surface-color);
+  border-radius: 12px;
+  border-top: 3px solid var(--perso);
+}
+
+.modele img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.modele figcaption {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+/* ---------- Capacités ---------- */
+.capacites {
+  display: grid;
+  gap: 1rem;
+}
+
+.capacite {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem;
+  background: var(--ifm-background-surface-color);
+  border-left: 4px solid var(--perso);
+  border-radius: 12px;
+}
+
+.capacite p {
+  margin: 0;
+}
+
+.capaciteImg {
+  width: 88px;
+  height: 88px;
+  flex-shrink: 0;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.capaciteMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.type {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.capaciteNom {
+  margin: 0.15rem 0 0.35rem;
+}
+
+.fusion {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid var(--perso);
+  background: color-mix(in srgb, var(--perso) 18%, transparent);
+}
+
+.fusion p {
+  margin: 0.25rem 0 0;
+}
+
+.augments {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.augment {
+  padding: 1rem;
+  text-align: center;
+  background: var(--ifm-background-surface-color);
+  border-radius: 12px;
+  border-bottom: 3px solid var(--perso);
+}
+
+.augment h3 {
+  margin: 0.5rem 0 0.35rem;
+}
+
+.augment p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.augmentIcon {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+/* ---------- Galerie ---------- */
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.galerieItem {
+  margin: 0;
+}
+
+.galerieItem img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--ifm-background-surface-color);
+  transition: transform 0.2s ease;
+}
+
+.galerieItem img:hover {
+  transform: scale(1.03);
+}
+
+.galerieItem figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.credit {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.bientot {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+@media (max-width: 996px) {
+  .apercu { grid-template-columns: 1fr; }
+  .header { height: 320px; }
+  .nom { font-size: 2.5rem; }
+}
+
+.lienAugments {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.lienAugments a {
+  color: var(--perso);
+  font-weight: 600;
+}

@@ -98,3 +98,24 @@ html {
 .footer--dark {
   --ifm-footer-background-color: #0c0a0d;
 }
+
+@font-face {
+  font-family: 'Germania One';
+  src: url('../fonts/GermaniaOne-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+.navbar .dropdown__link {
+  color: var(--ifm-color-primary);
+  background-color: var(--ifm-dropdown-hover-background-color);
+  margin-bottom: 0.25rem;
+}
+
+.navbar .dropdown__link:last-child {
+  margin-bottom: 0;
+}
+
+.navbar .dropdown__link:hover {
+  color: var(--ifm-color-primary-lighter);
+  background-color: color-mix(in srgb, var(--ifm-color-primary) 18%, transparent);
+}

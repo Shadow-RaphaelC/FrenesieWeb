@@ -1,3 +1,10 @@
-# Fleur De Lys
+---
+title: Fleur-de-Lys
+sidebar_position: 2
+hide_title: true
+hide_table_of_contents: true
+---
 
-À venir.
+import CharacterPage from '@site/src/components/CharacterPage';
+
+<CharacterPage id="fleur-de-lys" />

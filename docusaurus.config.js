@@ -59,7 +59,7 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
-          sidebarPath: './sidebars.js',
+          sidebarPath: false,
           routeBasePath: 'wiki',
         },
         blog: false,
@@ -99,14 +99,17 @@ const config = {
         {
           type: 'dropdown',
           label: 'Personnages',
+          to: '/wiki/personnages',
           position: 'left',
           items: [
+            { type: 'doc', docId: 'personnages/index', label: 'Tous les personnages' },
             { type: 'doc', docId: 'personnages/umbris', label: 'Umbris' },
             { type: 'doc', docId: 'personnages/fleur-de-lys', label: 'Fleur-de-Lys' },
             { type: 'doc', docId: 'personnages/lee-mao', label: 'Lee Mao' },
             { type: 'doc', docId: 'personnages/melodieuzze', label: 'Mélodieuzze' },
           ],
         },
+        { type: 'doc', docId: 'augmentations', label: 'Augmentations', position: 'left' },
         {
           type: 'dropdown',
           label: 'Profil',
