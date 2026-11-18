@@ -26,4 +26,6 @@ export const augmentsBase = [
     description: "Tu te déplaces plus vite pour esquiver ou rattraper un ennemi." },
   { nom: 'Réduction des délais', icon: '/img/Augments/cdreduction.png',
     description: 'Tes capacités se rechargent plus vite.' },
+  { nom: 'Critique', icon: '/img/Augments/crit.png',
+    description: 'Tes attaques ont une chance d’infliger un coup critique pour des dégâts supplémentaires.' },
 ];
