@@ -110,16 +110,6 @@ const config = {
           ],
         },
         { type: 'doc', docId: 'augmentations', label: 'Augmentations', position: 'left' },
-        {
-          type: 'dropdown',
-          label: 'Profil',
-          to: '/profil',
-          position: 'left',
-          items: [
-            { label: 'Connexion', to: '/profil/connexion' },
-            { label: 'Inscription', to: '/profil/inscription' },
-          ],
-        },
       ],
       },
       footer: {

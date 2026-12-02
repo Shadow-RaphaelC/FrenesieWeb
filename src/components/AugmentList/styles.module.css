@@ -42,3 +42,18 @@
 @media (max-width: 600px) {
   .card { flex-basis: 100%; }
 }
+
+.valeurs {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.valeur {
+  border: 2px solid var(--rarete);
+  background: color-mix(in srgb, var(--rarete) 18%, transparent);
+  border-radius: 6px;
+  padding: 0.05rem 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
