@@ -94,9 +94,9 @@ const personnages = {
     augments: [
       { nom: 'Tourbillon', icon: '/img/Augments/fleurdelysaugment.png',
         description: "Son attaque de base frappe tout autour de lui, à 360 degrés." },
-      { nom: 'Vive le Québec libre', icon: '...unchanged...',
+      { nom: 'Vive le Québec libre', icon: '/img/Augments/fleurdelysaugment.png',
         description: "La poussé de bouclier plante un drapeau qui le soigne tant qu'il reste à proximité." },
-      { nom: 'Patrimoine Québécois', icon: '...unchanged...',
+      { nom: 'Patrimoine Québécois', icon: '/img/Augments/fleurdelysaugment.png',
         description: "Infliger des dégâts avec une capacité lui donne un bouclier de surplus de vie." },
     ],
     histoire: `Guy Tremblay est un patriote québécois. Depuis le référendum de René Lévesque, 
